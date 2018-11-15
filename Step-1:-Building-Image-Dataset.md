@@ -18,7 +18,7 @@ For this example, I have an image set that contains images of men and women. The
 
 I want the model to recognize the difference between men and women, so I have created two folders - one called male and one called female - that I will separate the images into. After this is done, I have two folders that contain roughly the same amount of photos.
 
-
+![Image of Folders](https://github.com/abagaylelb/tensorflow-facial-images/blob/master/image.png)
 
 # c. Sorting Images
 The thing about machine learning is that if you test the model with an image that the model was trained with, it will likely do a good job of classifying it. So, I am going to take between 10-20% of the images I have and put remove them from the folders to use for testing later. The best way to do this is just to do it randomly so as not to create image bias by selecting certain photos to test on. I will ensure that there is demographic diversity in the test set, however. 
