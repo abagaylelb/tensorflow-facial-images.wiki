@@ -1,1 +1,9 @@
-In order to use your newly created image dataset, you will need to install Tensorflow and set up the correct directories on your computer. 
+In order to use your newly created image dataset, you will need to install Tensorflow and set up the correct directories on your computer. Tensorflow has an in-depth tutorial of how to do this (https://www.tensorflow.org/install/), but the basics are below.
+
+a. Install Python 3
+Link to the latest version: https://www.python.org/downloads/
+Tensorflow for Windows only works with Python 3. 
+
+Make sure when you install Python you also install pip. 
+
+b. Install Tensorflow
