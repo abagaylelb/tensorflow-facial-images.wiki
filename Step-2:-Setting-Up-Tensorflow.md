@@ -1,0 +1,1 @@
+In order to use your newly created image dataset, you will need to install Tensorflow and set up the correct directories on your computer. 
