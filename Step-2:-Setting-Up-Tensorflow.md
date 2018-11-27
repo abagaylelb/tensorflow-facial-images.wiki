@@ -7,3 +7,12 @@ Tensorflow for Windows only works with Python 3.
 Make sure when you install Python you also install **pip**. This will allow you to download Tensorflow.
 
 # b. Install Tensorflow
+Using pip, you can install Tensorflow.
+
+To install the current release for CPU-only (adequate for small models):
+
+```pip install tensorflow```
+
+Use the GPU package for CUDA-enabled GPU cards (better for larger projects):
+
+```pip install tensorflow-gpu```
