@@ -6,7 +6,7 @@ You should have saved images from your dataset that you did not use for training
 
 Additionally, gather similar images from a different dataset with possibly different lighting conditions or angles to test the sensitivity of your model.
 
-#. b. Test Images
+# b. Test Images
 
 Use the following script to have your model label a test image. It will give you a guess of what the image is based on your labels and folders.
 
