@@ -2,7 +2,7 @@ In order to use your newly created image dataset, you will need to install Tenso
 
 # a. Install Python 3
 Link to the latest version: https://www.python.org/downloads/
-Tensorflow for Windows only works with Python 3. 
+Tensorflow for Windows only works with Python 3.3-3.6. Other operating systems work with Python 2.7 and Python 3 versions. 
 
 Make sure when you install Python you also install **pip**. This will allow you to download Tensorflow.
 
