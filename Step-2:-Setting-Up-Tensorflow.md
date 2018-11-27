@@ -16,3 +16,7 @@ To install the current release for CPU-only (adequate for small models):
 Use the GPU package for CUDA-enabled GPU cards (better for larger projects):
 
 ```pip install tensorflow-gpu```
+
+Next, verify the install worked properly:
+
+```python3 -c "import tensorflow as tf; tf.enable_eager_execution(); print(tf.reduce_sum(tf.random_normal([1000, 1000])))"```
