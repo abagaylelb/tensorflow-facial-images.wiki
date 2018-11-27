@@ -10,7 +10,7 @@ Additionally, gather similar images from a different dataset with possibly diffe
 
 Use the following script to have your model label a test image. It will give you a guess of what the image is based on your labels and folders.
 
-```python -m scripts.label_image  --graph=tf_files/retrained_graph.pb  --image=tf_files/***test***.jpg```
+```python -m scripts.label_image  --graph=tf_files/retrained_graph.pb  --image=tf_files/photo_name_here.jpg```
 
 If you supplied the model with enough testing data, tests you make from your original dataset should perform well. 
 
