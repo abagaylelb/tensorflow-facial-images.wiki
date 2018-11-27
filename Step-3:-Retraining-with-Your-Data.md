@@ -11,3 +11,5 @@ Tensorflow has ready-made models you can retrain with your data. There are sever
 Use the following script to create an initial model using your data: 
 
 ```python -m scripts.retrain \  --bottleneck_dir=tf_files/bottlenecks \  --model_dir=tf_files/models/"${ARCHITECTURE}" \  --summaries_dir=tf_files/training_summaries/"${ARCHITECTURE}" \  --output_graph=tf_files/retrained_graph.pb \  --output_labels=tf_files/retrained_labels.txt \  --architecture="mobilenet_0.50_224" \  --image_dir=tf_files```
+
+If everything goes as it should, it will take several minutes for this process to complete and several messages should run through your command window.
